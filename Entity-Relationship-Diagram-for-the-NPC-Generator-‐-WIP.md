@@ -5,4 +5,4 @@ The following ERD - Entity Relationship Diagram represents:
 This is also to help visualise that attributes and relationships between entities is normalized and adhere to 3NF. Ensuring no redundant or multi-valued attributes. 
 
 
-![NPCGenerator](https://github.com/user-attachments/assets/09958ac7-fc5f-4e8d-9a2c-f4d40e9730b1)
+![NPCGenerator-Entity Relationship drawio](https://github.com/user-attachments/assets/879dd19d-51e5-4e3f-b417-b94ff515fa11)
